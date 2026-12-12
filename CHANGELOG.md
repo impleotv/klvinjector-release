@@ -1,6 +1,10 @@
 ﻿Change Log
 ==========
 
+
+### Ver. 4.5.1 (12/12/26)
+	- Update manual
+
 ### Ver. 4.5.0 (12/12/26)
 	- Add automatic time offset detection
 
