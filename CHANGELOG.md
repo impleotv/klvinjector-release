@@ -1,6 +1,9 @@
 ﻿Change Log
 ==========
 
+### Ver. 4.5.0 (12/12/26)
+	- Add automatic time offset detection
+
 ### Ver. 4.4.0 (30/08/26)
 	- Low level Ver. 1.7.38 (27/7/26)
 	- Update ffmpeg to 8.1.2.
